@@ -1,0 +1,7 @@
+{
+  "versionCode": 50,
+  "versionName": "1.17.2",
+  "apkUrl": "https://github.com/10086qaz-2025/xinghe-music-release/releases/download/v1.17.2/xinghe-music-1.17.2.apk",
+  "changelog": "1.17.2：浅色模式图标统一压成墨色（不再粉/黄/紫/绿各一个）；「我的」精简为 5 项并修复最后一行被播放条压住；QQ 登录自动切到账号密码表单；音源增加跨平台兜底（原平台取不到就用歌名去酷狗/酷我/QQ 重搜）；新增歌词设置（字号/对齐）与桌面歌词悬浮条；播放页封面换成唱片占位图；检查更新对坏清单给出可读提示。",
+  "minSdk": 21
+}
