@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.17.3",
-  "apkUrl": "https://github.com/10086qaz-2025/xinghe-music-release/releases/download/v1.17.3/xinghe-music-1.17.3.apk",
-  "changelog": "1.17.3：弹窗全部自绘（去掉系统灰标题条/蓝分隔线/系统绿按钮）；排行榜改为真榜单（酷狗/网易官方榜可选，不再拿关键词冒充）；QQ 歌单导入不需要登录，粘贴链接或数字 ID 直接出歌；歌词优先走网关（逐字 lrc）；音效回到阿离原版的银河音效。",
+  "versionCode": 52,
+  "versionName": "1.17.4",
+  "apkUrl": "https://github.com/10086qaz-2025/xinghe-music-release/releases/download/v1.17.4/xinghe-music-1.17.4.apk",
+  "changelog": "1.17.4：歌词剥离逐字时间标签（不再显示 <00:57.45>）；歌单导入支持 QQ/网易短链（自动跟跳转拿真实 ID）；导入失败直接显示原因。",
   "minSdk": 21
 }
