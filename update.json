@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.17.4",
-  "apkUrl": "https://github.com/10086qaz-2025/xinghe-music-release/releases/download/v1.17.4/xinghe-music-1.17.4.apk",
-  "changelog": "1.17.4：歌词剥离逐字时间标签（不再显示 <00:57.45>）；歌单导入支持 QQ/网易短链（自动跟跳转拿真实 ID）；导入失败直接显示原因。",
+  "versionCode": 53,
+  "versionName": "1.17.5",
+  "apkUrl": "https://github.com/10086qaz-2025/xinghe-music-release/releases/download/v1.17.5/xinghe-music-1.17.5.apk",
+  "changelog": "1.17.5：QQ 登录改用 y.qq.com 首页自带登录弹层（同气泡水），底部「完成登录」一键取 cookie；不再走二维码加载不出的 xlogin 页。",
   "minSdk": 21
 }
